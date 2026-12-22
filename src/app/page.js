@@ -8,10 +8,12 @@ import TechnologyExpertise from '@/components/TechnologyExpertise';
 import OurWorkSection from '@/components/OurWorkSection';
 import WhyZeowl from '@/components/WhyZeowl';
 import TestimonialsSection from '@/components/TestimonialsSection';
+import WelcomeIntro from '@/components/WelcomeIntro';
 
 export default function Page() {
   return (
     <>
+      <WelcomeIntro />
       <div className="relative lg:sticky top-0 min-h-screen lg:h-screen bg-white text-brand-navy flex flex-col justify-center items-center px-4 sm:px-8 py-20 lg:py-0 z-0 overflow-hidden">
 
         {/* Background glow */}
@@ -132,17 +134,17 @@ export default function Page() {
               </div>
             </div>
 
-            {/* RIGHT SIDE (Ecosystem) - Scaled Down */}
-            <div className="relative w-full aspect-square flex items-center justify-center max-w-[320px] sm:max-w-[420px] lg:max-w-[500px] mx-auto scale-90 sm:scale-95 lg:scale-100">
+            {/* RIGHT SIDE (Ecosystem) */}
+            <div className="relative w-full aspect-square flex items-center justify-center max-w-[360px] sm:max-w-[460px] lg:max-w-[540px] xl:max-w-[580px] mx-auto">
               {/* Orbital Rings */}
-              <div className="absolute inset-0 m-auto w-[90%] h-[90%] border border-[#EEF1F4] rounded-full"></div>
-              <div className="absolute inset-0 m-auto w-[65%] h-[65%] border-2 border-[#E2E8F0] border-dashed rounded-full animate-[spin_40s_linear_infinite]"></div>
+              <div className="absolute inset-0 m-auto w-[92%] h-[92%] border border-[#EEF1F4] rounded-full"></div>
+              <div className="absolute inset-0 m-auto w-[66%] h-[66%] border-2 border-[#E2E8F0] border-dashed rounded-full animate-[spin_40s_linear_infinite]"></div>
               <div className="absolute inset-0 m-auto w-[36%] h-[36%] bg-white rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.03)] flex items-center justify-center border border-[#EEF1F4]/50 z-10 p-2 sm:p-3">
                 <img src="/logo/ZEOWL.png" alt="Zeowl" className="h-12 sm:h-18 lg:h-22 max-w-[85%] w-auto object-contain" />
               </div>
 
               {/* Dotted points / Glows */}
-              <div className="absolute inset-0 m-auto w-[90%] h-[90%] rounded-full animate-[spin_60s_linear_infinite]">
+              <div className="absolute inset-0 m-auto w-[92%] h-[92%] rounded-full animate-[spin_60s_linear_infinite]">
                 <div className="absolute top-[-3px] left-1/2 w-1.5 h-1.5 bg-[#FF7A18] rounded-full shadow-[0_0_8px_#FF7A18]"></div>
                 <div className="absolute bottom-1/4 right-2 w-1 h-1 bg-[#FF7A18] rounded-full shadow-[0_0_6px_#FF7A18]"></div>
               </div>
@@ -150,71 +152,68 @@ export default function Page() {
               {/* Nodes container */}
               <div className="absolute inset-0 w-full h-full z-20" style={{ animation: 'orbit-spin 40s linear infinite' }}>
                 {/* STRATEGY */}
-                <div className="absolute w-24 h-24" style={{ top: '17.5%', left: '50%', transform: 'translate(-50%, -50%)' }}>
+                <div className="absolute w-28 h-28 sm:w-32 sm:h-32" style={{ top: '16%', left: '50%', transform: 'translate(-50%, -50%)' }}>
                   <div className="w-full h-full" style={{ animation: 'reverse-spin 40s linear infinite' }}>
-                    <div className="w-full h-full bg-white rounded-full p-2.5 flex flex-col items-center justify-center text-center shadow-[0_6px_20px_rgba(0,0,0,0.05)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_10px_30px_rgba(255,122,24,0.1)] hover:border-[#FF7A18]/30 transition-all duration-300 cursor-default group">
-                      <svg className="text-[#FF7A18] mb-1 transform group-hover:-translate-y-0.5 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
-                      <span className="text-[#071A35] font-bold text-[9px] group-hover:text-[#FF7A18] transition-colors duration-300">STRATEGY</span>
-                      <span className="text-[#566579] text-[7px] mt-0.5">Plan for impact</span>
+                    <div className="w-full h-full bg-white rounded-full p-2 sm:p-3 flex flex-col items-center justify-center text-center shadow-[0_6px_22px_rgba(0,0,0,0.06)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_12px_32px_rgba(255,122,24,0.12)] hover:border-[#FF7A18]/40 transition-all duration-300 cursor-default group">
+                      <svg className="text-[#FF7A18] mb-1 sm:mb-1.5 transform group-hover:-translate-y-0.5 transition-transform duration-300 w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
+                      <span className="text-[#071A35] font-bold text-[11px] sm:text-xs tracking-wide group-hover:text-[#FF7A18] transition-colors duration-300 leading-tight">STRATEGY</span>
+                      <span className="text-[#566579] text-[9px] sm:text-[10px] font-medium mt-0.5 leading-tight">Plan for impact</span>
                     </div>
                   </div>
                 </div>
                 {/* AI SOLUTIONS */}
-                <div className="absolute w-24 h-24" style={{ top: '33.75%', left: '78.145%', transform: 'translate(-50%, -50%)' }}>
+                <div className="absolute w-28 h-28 sm:w-32 sm:h-32" style={{ top: '33%', left: '79.5%', transform: 'translate(-50%, -50%)' }}>
                   <div className="w-full h-full" style={{ animation: 'reverse-spin 40s linear infinite' }}>
-                    <div className="w-full h-full bg-white rounded-full p-2.5 flex flex-col items-center justify-center text-center shadow-[0_6px_20px_rgba(0,0,0,0.05)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_10px_30px_rgba(255,122,24,0.1)] hover:border-[#FF7A18]/30 transition-all duration-300 cursor-default group">
-                      <svg className="text-[#FF7A18] mb-1 transform group-hover:-translate-y-0.5 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z" /><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z" /></svg>
-                      <span className="text-[#071A35] font-bold text-[9px] group-hover:text-[#FF7A18] transition-colors duration-300">AI SOLUTIONS</span>
-                      <span className="text-[#566579] text-[7px] mt-0.5">Innovate smarter</span>
+                    <div className="w-full h-full bg-white rounded-full p-2 sm:p-3 flex flex-col items-center justify-center text-center shadow-[0_6px_22px_rgba(0,0,0,0.06)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_12px_32px_rgba(255,122,24,0.12)] hover:border-[#FF7A18]/40 transition-all duration-300 cursor-default group">
+                      <svg className="text-[#FF7A18] mb-1 sm:mb-1.5 transform group-hover:-translate-y-0.5 transition-transform duration-300 w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z" /><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z" /></svg>
+                      <span className="text-[#071A35] font-bold text-[11px] sm:text-xs tracking-wide group-hover:text-[#FF7A18] transition-colors duration-300 leading-tight">AI SOLUTIONS</span>
+                      <span className="text-[#566579] text-[9px] sm:text-[10px] font-medium mt-0.5 leading-tight">Innovate smarter</span>
                     </div>
                   </div>
                 </div>
                 {/* AUTOMATION */}
-                <div className="absolute w-24 h-24" style={{ top: '66.25%', left: '78.145%', transform: 'translate(-50%, -50%)' }}>
+                <div className="absolute w-28 h-28 sm:w-32 sm:h-32" style={{ top: '67%', left: '79.5%', transform: 'translate(-50%, -50%)' }}>
                   <div className="w-full h-full" style={{ animation: 'reverse-spin 40s linear infinite' }}>
-                    <div className="w-full h-full bg-white rounded-full p-2.5 flex flex-col items-center justify-center text-center shadow-[0_6px_20px_rgba(0,0,0,0.05)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_10px_30px_rgba(255,122,24,0.1)] hover:border-[#FF7A18]/30 transition-all duration-300 cursor-default group">
-                      <svg className="text-[#FF7A18] mb-1 transform group-hover:-translate-y-0.5 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" /><path d="M7 11v4a2 2 0 0 0 2 2h4" /><rect width="8" height="8" x="13" y="13" rx="2" /></svg>
-                      <span className="text-[#071A35] font-bold text-[9px] group-hover:text-[#FF7A18] transition-colors duration-300">AUTOMATION</span>
-                      <span className="text-[#566579] text-[7px] mt-0.5">Work smarter</span>
+                    <div className="w-full h-full bg-white rounded-full p-2 sm:p-3 flex flex-col items-center justify-center text-center shadow-[0_6px_22px_rgba(0,0,0,0.06)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_12px_32px_rgba(255,122,24,0.12)] hover:border-[#FF7A18]/40 transition-all duration-300 cursor-default group">
+                      <svg className="text-[#FF7A18] mb-1 sm:mb-1.5 transform group-hover:-translate-y-0.5 transition-transform duration-300 w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" /><path d="M7 11v4a2 2 0 0 0 2 2h4" /><rect width="8" height="8" x="13" y="13" rx="2" /></svg>
+                      <span className="text-[#071A35] font-bold text-[11px] sm:text-xs tracking-wide group-hover:text-[#FF7A18] transition-colors duration-300 leading-tight">AUTOMATION</span>
+                      <span className="text-[#566579] text-[9px] sm:text-[10px] font-medium mt-0.5 leading-tight">Work smarter</span>
                     </div>
                   </div>
                 </div>
                 {/* GROWTH */}
-                <div className="absolute w-24 h-24" style={{ top: '82.5%', left: '50%', transform: 'translate(-50%, -50%)' }}>
+                <div className="absolute w-28 h-28 sm:w-32 sm:h-32" style={{ top: '84%', left: '50%', transform: 'translate(-50%, -50%)' }}>
                   <div className="w-full h-full" style={{ animation: 'reverse-spin 40s linear infinite' }}>
-                    <div className="w-full h-full bg-white rounded-full p-2.5 flex flex-col items-center justify-center text-center shadow-[0_6px_20px_rgba(0,0,0,0.05)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_10px_30px_rgba(255,122,24,0.1)] hover:border-[#FF7A18]/30 transition-all duration-300 cursor-default group">
-                      <svg className="text-[#FF7A18] mb-1 transform group-hover:-translate-y-0.5 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>
-                      <span className="text-[#071A35] font-bold text-[9px] group-hover:text-[#FF7A18] transition-colors duration-300">GROWTH</span>
-                      <span className="text-[#566579] text-[7px] mt-0.5">Scale together</span>
+                    <div className="w-full h-full bg-white rounded-full p-2 sm:p-3 flex flex-col items-center justify-center text-center shadow-[0_6px_22px_rgba(0,0,0,0.06)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_12px_32px_rgba(255,122,24,0.12)] hover:border-[#FF7A18]/40 transition-all duration-300 cursor-default group">
+                      <svg className="text-[#FF7A18] mb-1 sm:mb-1.5 transform group-hover:-translate-y-0.5 transition-transform duration-300 w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>
+                      <span className="text-[#071A35] font-bold text-[11px] sm:text-xs tracking-wide group-hover:text-[#FF7A18] transition-colors duration-300 leading-tight">GROWTH</span>
+                      <span className="text-[#566579] text-[9px] sm:text-[10px] font-medium mt-0.5 leading-tight">Scale together</span>
                     </div>
                   </div>
                 </div>
                 {/* TECHNOLOGY */}
-                <div className="absolute w-24 h-24" style={{ top: '66.25%', left: '21.855%', transform: 'translate(-50%, -50%)' }}>
+                <div className="absolute w-28 h-28 sm:w-32 sm:h-32" style={{ top: '67%', left: '20.5%', transform: 'translate(-50%, -50%)' }}>
                   <div className="w-full h-full" style={{ animation: 'reverse-spin 40s linear infinite' }}>
-                    <div className="w-full h-full bg-white rounded-full p-2.5 flex flex-col items-center justify-center text-center shadow-[0_6px_20px_rgba(0,0,0,0.05)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_10px_30px_rgba(255,122,24,0.1)] hover:border-[#FF7A18]/30 transition-all duration-300 cursor-default group">
-                      <svg className="text-[#FF7A18] mb-1 transform group-hover:-translate-y-0.5 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2" /><rect x="9" y="9" width="6" height="6" /><line x1="9" y1="1" x2="9" y2="4" /><line x1="15" y1="1" x2="15" y2="4" /><line x1="9" y1="20" x2="9" y2="23" /><line x1="15" y1="20" x2="15" y2="23" /><line x1="20" y1="9" x2="23" y2="9" /><line x1="20" y1="14" x2="23" y2="14" /><line x1="1" y1="9" x2="4" y2="9" /><line x1="1" y1="14" x2="4" y2="14" /></svg>
-                      <span className="text-[#071A35] font-bold text-[9px] group-hover:text-[#FF7A18] transition-colors duration-300">TECHNOLOGY</span>
-                      <span className="text-[#566579] text-[7px] mt-0.5">Build for scale</span>
+                    <div className="w-full h-full bg-white rounded-full p-2 sm:p-3 flex flex-col items-center justify-center text-center shadow-[0_6px_22px_rgba(0,0,0,0.06)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_12px_32px_rgba(255,122,24,0.12)] hover:border-[#FF7A18]/40 transition-all duration-300 cursor-default group">
+                      <svg className="text-[#FF7A18] mb-1 sm:mb-1.5 transform group-hover:-translate-y-0.5 transition-transform duration-300 w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2" /><rect x="9" y="9" width="6" height="6" /><line x1="9" y1="1" x2="9" y2="4" /><line x1="15" y1="1" x2="15" y2="4" /><line x1="9" y1="20" x2="9" y2="23" /><line x1="15" y1="20" x2="15" y2="23" /><line x1="20" y1="9" x2="23" y2="9" /><line x1="20" y1="14" x2="23" y2="14" /><line x1="1" y1="9" x2="4" y2="9" /><line x1="1" y1="14" x2="4" y2="14" /></svg>
+                      <span className="text-[#071A35] font-bold text-[11px] sm:text-xs tracking-wide group-hover:text-[#FF7A18] transition-colors duration-300 leading-tight">TECHNOLOGY</span>
+                      <span className="text-[#566579] text-[9px] sm:text-[10px] font-medium mt-0.5 leading-tight">Build for scale</span>
                     </div>
                   </div>
                 </div>
                 {/* DESIGN */}
-                <div className="absolute w-24 h-24" style={{ top: '33.75%', left: '21.855%', transform: 'translate(-50%, -50%)' }}>
+                <div className="absolute w-28 h-28 sm:w-32 sm:h-32" style={{ top: '33%', left: '20.5%', transform: 'translate(-50%, -50%)' }}>
                   <div className="w-full h-full" style={{ animation: 'reverse-spin 40s linear infinite' }}>
-                    <div className="w-full h-full bg-white rounded-full p-2.5 flex flex-col items-center justify-center text-center shadow-[0_6px_20px_rgba(0,0,0,0.05)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_10px_30px_rgba(255,122,24,0.1)] hover:border-[#FF7A18]/30 transition-all duration-300 cursor-default group">
-                      <svg className="text-[#FF7A18] mb-1 transform group-hover:-translate-y-0.5 transition-transform duration-300" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 19l7-7 3 3-7 7-3-3z" /><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" /><path d="M2 2l7.586 7.586" /><circle cx="11" cy="11" r="2" /></svg>
-                      <span className="text-[#071A35] font-bold text-[9px] group-hover:text-[#FF7A18] transition-colors duration-300">DESIGN</span>
-                      <span className="text-[#566579] text-[7px] mt-0.5">Create with purpose</span>
+                    <div className="w-full h-full bg-white rounded-full p-2 sm:p-3 flex flex-col items-center justify-center text-center shadow-[0_6px_22px_rgba(0,0,0,0.06)] border border-[#EEF1F4] hover:scale-110 hover:shadow-[0_12px_32px_rgba(255,122,24,0.12)] hover:border-[#FF7A18]/40 transition-all duration-300 cursor-default group">
+                      <svg className="text-[#FF7A18] mb-1 sm:mb-1.5 transform group-hover:-translate-y-0.5 transition-transform duration-300 w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 19l7-7 3 3-7 7-3-3z" /><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" /><path d="M2 2l7.586 7.586" /><circle cx="11" cy="11" r="2" /></svg>
+                      <span className="text-[#071A35] font-bold text-[11px] sm:text-xs tracking-wide group-hover:text-[#FF7A18] transition-colors duration-300 leading-tight">DESIGN</span>
+                      <span className="text-[#566579] text-[9px] sm:text-[10px] font-medium mt-0.5 leading-tight">Create with purpose</span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-
-
-
         </div>
       </section>
 

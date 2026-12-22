@@ -197,12 +197,12 @@ export default function TrustedLogosSection() {
         {/* LINE 1: Vector Logos Scroll to LEFT automatically        */}
         {/* ======================================================== */}
         <div className="w-full overflow-hidden flex items-center">
-          <div className="brand-marquee-left items-center gap-12 sm:gap-16 pr-12 sm:pr-16">
+          <div className="brand-marquee-left flex w-max items-center gap-12 sm:gap-16 pr-12 sm:pr-16">
             {/* Set 1 */}
             {rowOneLogos.map((item, i) => (
               <div
                 key={`logo-r1-a-${i}`}
-                className="flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
+                className="shrink-0 flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
                 title={item.name}
               >
                 {item.svg}
@@ -212,7 +212,7 @@ export default function TrustedLogosSection() {
             {rowOneLogos.map((item, i) => (
               <div
                 key={`logo-r1-b-${i}`}
-                className="flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
+                className="shrink-0 flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
                 title={item.name}
               >
                 {item.svg}
@@ -225,12 +225,12 @@ export default function TrustedLogosSection() {
         {/* LINE 2: Vector Logos Scroll to RIGHT automatically       */}
         {/* ======================================================== */}
         <div className="w-full overflow-hidden flex items-center">
-          <div className="brand-marquee-right items-center gap-12 sm:gap-16 pr-12 sm:pr-16">
+          <div className="brand-marquee-right flex w-max items-center gap-12 sm:gap-16 pr-12 sm:pr-16">
             {/* Set 1 */}
             {rowTwoLogos.map((item, i) => (
               <div
                 key={`logo-r2-a-${i}`}
-                className="flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
+                className="shrink-0 flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
                 title={item.name}
               >
                 {item.svg}
@@ -240,7 +240,7 @@ export default function TrustedLogosSection() {
             {rowTwoLogos.map((item, i) => (
               <div
                 key={`logo-r2-b-${i}`}
-                className="flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
+                className="shrink-0 flex items-center justify-center px-6 sm:px-8 py-3 opacity-95 hover:opacity-100 hover:scale-108 transition-all duration-300 cursor-pointer"
                 title={item.name}
               >
                 {item.svg}

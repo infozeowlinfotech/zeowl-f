@@ -31,10 +31,11 @@ function LayersStackIcon({ className = 'w-7 h-7 text-[#FF7A18]' }) {
   );
 }
 
-function CloudInfrastructureIcon({ className = 'w-7 h-7 text-[#FF7A18]' }) {
+function MegaphoneMarketingIcon({ className = 'w-7 h-7 text-[#FF7A18]' }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+      <path d="m3 11 18-5v12L3 14v-3z" />
+      <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
     </svg>
   );
 }
@@ -232,17 +233,17 @@ export default function ProjectMindCTA() {
                 </div>
               </div>
 
-              {/* Row 3: Cloud & DevOps */}
+              {/* Row 3: Digital Marketing */}
               <div className="flex items-center gap-4 sm:gap-5 group">
                 <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-white shadow-[0_6px_20px_rgba(255,122,24,0.12)] border border-orange-100 flex items-center justify-center text-[#FF7A18] group-hover:scale-105 group-hover:border-[#FF7A18]/40 transition-transform duration-300 shrink-0">
-                  <CloudInfrastructureIcon className="w-6 h-6 sm:w-7 sm:h-7 text-[#FF7A18]" />
+                  <MegaphoneMarketingIcon className="w-6 h-6 sm:w-7 sm:h-7 text-[#FF7A18]" />
                 </div>
                 <div className="flex flex-col">
                   <h3 className="font-heading text-lg sm:text-xl font-extrabold text-[#06182F] tracking-tight group-hover:text-[#FF7A18] transition-colors">
-                    Cloud &amp; DevOps
+                    Digital Marketing
                   </h3>
                   <p className="font-body text-[#566579] text-xs sm:text-sm font-medium">
-                    Scalable, Secure &amp; Reliable Infrastructure
+                    Data-Driven Growth &amp; Brand Visibility
                   </p>
                 </div>
               </div>

@@ -79,8 +79,6 @@ const HowWeWorkSection = () => {
           {/* Left Side: Headline */}
           <div className="lg:max-w-2xl w-full text-center lg:text-left flex flex-col items-center lg:items-start">
             <div className="flex items-center justify-center lg:justify-start gap-4 mb-6">
-              <span className="text-[#0052ff] font-bold text-lg">04.</span>
-              <div className="w-12 h-[2px] bg-gray-300"></div>
               <span className="text-gray-500 font-semibold tracking-widest text-sm uppercase">How We Work</span>
             </div>
             <h2 className="text-[#071a35] text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight">

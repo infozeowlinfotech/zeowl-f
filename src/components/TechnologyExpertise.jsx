@@ -143,14 +143,14 @@ export default function TechnologyExpertise() {
                >
                  {/* Orange Bottom Border Highlight */}
                  {item.type !== 'center' && (
-                   <div className="absolute inset-0 bg-[#FF7A18] hexagon-shape transform translate-y-[3px] transition-all duration-300 group-hover:translate-y-[6px] group-hover:drop-shadow-[0_10px_15px_rgba(255,122,24,0.4)]"></div>
+                   <div className="absolute inset-0 bg-[#FF7A18] hexagon-shape transform translate-y-[3px] transition-all duration-300 group-hover:translate-y-[4px]"></div>
                  )}
                  
                  {/* Main Hexagon */}
                  <div className={`absolute inset-0 flex flex-col items-center justify-center hexagon-shape transition-colors duration-300
                    ${item.type === 'center' 
                      ? 'bg-[#071a35] text-white hover:bg-[#0c2447]' 
-                     : 'bg-white text-[#071a35] group-hover:bg-orange-50/20'
+                     : 'bg-white text-[#071a35]'
                    }
                  `}>
                     
@@ -161,8 +161,8 @@ export default function TechnologyExpertise() {
                       </div>
                     ) : (
                       <div className="flex flex-col items-center p-4 mt-2">
-                        <div className="w-10 h-10 mb-2 text-[#071a35] group-hover:text-[#FF7A18] transition-all duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_8px_12px_rgba(255,122,24,0.4)]">
-                          {iconHtml && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" dangerouslySetInnerHTML={{ __html: iconHtml }} />}
+                        <div className="w-10 h-10 mb-2 text-[#071a35] group-hover:text-[#FF7A18] transition-all duration-300 group-hover:scale-115 group-hover:drop-shadow-[0_8px_16px_rgba(255,122,24,0.65)]">
+                          {iconHtml && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" dangerouslySetInnerHTML={{ __html: iconHtml }} />}
                         </div>
                         <span className="font-extrabold text-[10px] text-center uppercase tracking-wider leading-tight whitespace-pre-line transition-colors duration-300 group-hover:text-[#FF7A18]">{item.title}</span>
                       </div>

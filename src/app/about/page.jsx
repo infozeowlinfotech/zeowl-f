@@ -7,7 +7,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import AboutHero from '@/components/about/AboutHero';
 import WhoWeAre from '@/components/about/WhoWeAre';
 import MissionVision from '@/components/about/MissionVision';
-import CoreValues from '@/components/about/CoreValues';
 import TechnologyStack from '@/components/about/TechnologyStack';
 import ProjectMindCTA from '@/components/about/ProjectMindCTA';
 
@@ -26,22 +25,19 @@ export default function AboutPage() {
 
   return (
     <div className="w-full bg-white text-[#06182F] overflow-x-hidden min-h-screen">
-      {/* 1. About Hero Section */}
+      {/* 1. About Hero Section with Header Banner & Ticker */}
       <AboutHero />
 
-      {/* 2. Section 2: Who We Are */}
+      {/* 2. Section 2: Who We Are & Our Story */}
       <WhoWeAre />
 
-      {/* 3. Section 3: Our Mission & Vision */}
+      {/* 3. Section 3: Our Mission, Vision & 4 Core Values Integrated */}
       <MissionVision />
 
-      {/* 4. Section 4: Our Core Values */}
-      <CoreValues />
-
-      {/* 5. Section 5: Technologies We Work With */}
+      {/* 4. Section 4: Technologies We Work With (Untouched) */}
       <TechnologyStack />
 
-      {/* 6. Section 6: Have a Project in Mind CTA */}
+      {/* 5. Section 5: Have a Project in Mind CTA (Untouched) */}
       <ProjectMindCTA />
     </div>
   );

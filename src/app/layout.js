@@ -1,6 +1,5 @@
 import { Geist, Geist_Mono, Caveat, Space_Grotesk, Inter, Manrope, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import ZeowlLoader from "@/components/loader/ZeowlLoader";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
@@ -135,7 +134,6 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-screen flex flex-col bg-white text-brand-navy relative">
         <SmoothScrollProvider>
-          <ZeowlLoader />
           <Navbar />
           <main className="flex-1 flex flex-col">
             {children}

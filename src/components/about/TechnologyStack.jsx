@@ -149,7 +149,7 @@ export default function TechnologyStack() {
       className="relative w-full py-20 lg:py-28 font-sans overflow-hidden bg-white"
     >
       {/* Background Graphic with Low Opacity so cards stand out cleanly */}
-      <div 
+      <div
         className="absolute inset-0 w-full h-full pointer-events-none select-none z-0 bg-no-repeat bg-cover bg-center opacity-30"
         style={{
           backgroundImage: "url('/about/tech-ecosystem-bg.png')",
@@ -157,7 +157,7 @@ export default function TechnologyStack() {
       />
 
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-        
+
         {/* Section Header */}
         <div
           ref={headerRef}
@@ -185,11 +185,10 @@ export default function TechnologyStack() {
           <button
             type="button"
             onClick={() => setActiveCategory('all')}
-            className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${
-              activeCategory === 'all'
-                ? 'bg-[#F57E20] text-white shadow-sm shadow-[#F57E20]/30'
-                : 'bg-white text-[#06182F]/70 border border-[#06182F]/10 hover:border-[#F57E20]/40 hover:text-[#06182F]'
-            }`}
+            className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${activeCategory === 'all'
+              ? 'bg-[#F57E20] text-white shadow-sm shadow-[#F57E20]/30'
+              : 'bg-white text-[#06182F]/70 border border-[#06182F]/10 hover:border-[#F57E20]/40 hover:text-[#06182F]'
+              }`}
           >
             All Categories
           </button>
@@ -198,11 +197,10 @@ export default function TechnologyStack() {
               key={cat.id}
               type="button"
               onClick={() => setActiveCategory(cat.id)}
-              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${
-                activeCategory === cat.id
-                  ? 'bg-[#F57E20] text-white shadow-sm shadow-[#F57E20]/30'
-                  : 'bg-white text-[#06182F]/70 border border-[#06182F]/10 hover:border-[#F57E20]/40 hover:text-[#06182F]'
-              }`}
+              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 cursor-pointer ${activeCategory === cat.id
+                ? 'bg-[#F57E20] text-white shadow-sm shadow-[#F57E20]/30'
+                : 'bg-white text-[#06182F]/70 border border-[#06182F]/10 hover:border-[#F57E20]/40 hover:text-[#06182F]'
+                }`}
             >
               {cat.name}
             </button>

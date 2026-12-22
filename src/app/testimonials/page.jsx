@@ -7,6 +7,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import TestimonialsHero from '@/components/testimonials/TestimonialsHero';
 import TrustedLogosSection from '@/components/testimonials/TrustedLogosSection';
 import TestimonialsGrid from '@/components/testimonials/TestimonialsGrid';
+import TestimonialsPDFs from '@/components/testimonials/TestimonialsPDFs';
 import TestimonialsCTA from '@/components/testimonials/TestimonialsCTA';
 
 if (typeof window !== 'undefined') {
@@ -32,7 +33,10 @@ export default function TestimonialsPage() {
       {/* 3. Client Feedback 3-Card Grid / Interactive Carousel */}
       <TestimonialsGrid />
 
-      {/* 4. Bottom Let's Build Something Great Wave CTA */}
+      {/* 4. Verified Client Testimonial PDFs (6 per row, 18 total) */}
+      <TestimonialsPDFs />
+
+      {/* 5. Bottom Let's Build Something Great Wave CTA */}
       <TestimonialsCTA />
     </main>
   );

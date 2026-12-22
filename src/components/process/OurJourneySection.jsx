@@ -183,11 +183,11 @@ export default function OurJourneySection() {
     <section
       ref={sectionRef}
       id="our-journey"
-      className="relative w-full bg-[#040C1A] text-white pt-32 sm:pt-40 lg:pt-44 pb-20 sm:pb-28 overflow-hidden select-none"
+      className="relative w-full bg-white text-[#071A35] pt-20 sm:pt-24 lg:pt-28 pb-20 sm:pb-28 overflow-hidden select-none"
     >
       {/* Ambient background glow spots */}
-      <div className="absolute top-0 left-1/4 w-[600px] h-[350px] bg-[#f57e20]/8 blur-[140px] rounded-full pointer-events-none" />
-      <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-[#f57e20]/10 blur-[150px] rounded-full pointer-events-none" />
+      <div className="absolute top-0 left-1/4 w-[600px] h-[350px] bg-[#f57e20]/5 blur-[140px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-[#f57e20]/5 blur-[150px] rounded-full pointer-events-none" />
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -204,22 +204,22 @@ export default function OurJourneySection() {
             </div>
 
             {/* Main Heading */}
-            <h2 className="journey-header-anim text-3xl sm:text-4xl lg:text-5xl font-['Space_Grotesk',sans-serif] font-bold text-white tracking-tight leading-[1.15] mb-4 text-center md:text-left">
+            <h2 className="journey-header-anim text-3xl sm:text-4xl lg:text-5xl font-['Space_Grotesk',sans-serif] font-bold text-[#071A35] tracking-tight leading-[1.15] mb-4 text-center md:text-left">
               A Structured Process <br className="hidden sm:inline" />
               for Your{' '}
-              <span className="bg-gradient-to-r from-[#f57e20] via-[#f57e20] to-[#E06714] bg-clip-text text-transparent drop-shadow-[0_0_25px_rgba(249,185,32,0.4)]">
+              <span className="bg-gradient-to-r from-[#f57e20] via-[#f57e20] to-[#E06714] bg-clip-text text-transparent">
                 Digital Success
               </span>
             </h2>
 
             {/* Subtitle */}
-            <p className="journey-header-anim text-sm sm:text-base text-white/80 font-['Inter',sans-serif] leading-relaxed text-center md:text-left mx-auto md:mx-0">
+            <p className="journey-header-anim text-sm sm:text-base text-slate-600 font-['Inter',sans-serif] leading-relaxed text-center md:text-left mx-auto md:mx-0">
               We follow a result-driven approach that ensures clarity, quality and long-term growth for your business.
             </p>
           </div>
 
           {/* Quick milestone selector tabs */}
-          <div className="journey-header-anim flex items-center justify-center gap-2 p-1.5 rounded-2xl bg-white/[0.05] border border-white/10 backdrop-blur-md mx-auto md:mx-0">
+          <div className="journey-header-anim flex items-center justify-center gap-2 p-1.5 rounded-2xl bg-slate-100 border border-slate-200 mx-auto md:mx-0">
             {journeyStages.map((stage, idx) => {
               const isActive = activeStep === idx;
               return (

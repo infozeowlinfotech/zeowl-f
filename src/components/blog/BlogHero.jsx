@@ -41,13 +41,10 @@ export default function BlogHero({
       {/* Laptop with Blog Mockup, Floating Post Cards, Bulb, Orbs */}
       {/* ======================================================== */}
       <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden z-0">
-        <Image
-          src="/blog/blog-hero-bg.png"
-          alt="Zeowl Blog & Technology Insights Background Artwork"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[75%_center] lg:object-center opacity-40 sm:opacity-65 lg:opacity-100 select-none filter contrast-[1.02] transition-opacity duration-300"
+        <img
+          src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=2000&auto=format&fit=crop&q=90"
+          alt="Zeowl Blog & Technology Insights Background"
+          className="w-full h-full object-cover object-[75%_center] lg:object-center opacity-35 sm:opacity-55 lg:opacity-85 select-none transition-opacity duration-300"
         />
 
         {/* Soft edge blend overlays for seamless header & section transitions */}

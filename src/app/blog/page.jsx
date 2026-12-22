@@ -7,7 +7,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import BlogHero from '@/components/blog/BlogHero';
 import FeaturedArticle from '@/components/blog/FeaturedArticle';
 import BlogGrid from '@/components/blog/BlogGrid';
-import BlogCTA from '@/components/blog/BlogCTA';
+import GrowthCTASection from '@/components/services/GrowthCTASection';
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger);
@@ -46,8 +46,8 @@ export default function BlogPage() {
         setSearchQuery={setSearchQuery}
       />
 
-      {/* 3. Tech Updates & Newsletter CTA */}
-      <BlogCTA />
+      {/* 4. Standard Growth CTA Section */}
+      <GrowthCTASection />
     </div>
   );
 }
